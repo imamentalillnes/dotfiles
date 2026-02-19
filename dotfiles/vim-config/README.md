@@ -1,0 +1,2 @@
+## Citations used for this outside of the given links to Vundle and its Plugin Page
+## 1. https://www.theserverside.com/blog/Coffee-Talk-Java-News-Stories-and-Opinions/run-Unix-shell-script-Linux-Ubuntu-command-chmod-777-permission-steps (because i forgot what the tag had to be)
